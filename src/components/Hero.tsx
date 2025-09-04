@@ -107,60 +107,60 @@ export default function Hero() {
 }
 
 /* ===== Avatar: monigote programando (SVG inline) ===== */
-function DeveloperAvatarSVG({ size = 180 }: { size?: number }) {
-  const gradId = "devGrad";
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 220 220"
-      role="img"
-      aria-label="Programador frente al portátil"
-      className="drop-shadow-xl"
-    >
-      <defs>
-        <linearGradient id={gradId} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#10B981" />
-          <stop offset="100%" stopColor="#065F46" />
-        </linearGradient>
-        <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
-          <feDropShadow dx="0" dy="4" stdDeviation="6" floodColor="#10b981" floodOpacity="0.35" />
-        </filter>
-      </defs>
+// function DeveloperAvatarSVG({ size = 180 }: { size?: number }) {
+//   const gradId = "devGrad";
+//   return (
+//     <svg
+//       width={size}
+//       height={size}
+//       viewBox="0 0 220 220"
+//       role="img"
+//       aria-label="Programador frente al portátil"
+//       className="drop-shadow-xl"
+//     >
+//       <defs>
+//         <linearGradient id={gradId} x1="0" y1="0" x2="1" y2="1">
+//           <stop offset="0%" stopColor="#10B981" />
+//           <stop offset="100%" stopColor="#065F46" />
+//         </linearGradient>
+//         <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+//           <feDropShadow dx="0" dy="4" stdDeviation="6" floodColor="#10b981" floodOpacity="0.35" />
+//         </filter>
+//       </defs>
 
-      {/* Fondo circular */}
-      <circle cx="110" cy="110" r="98" fill={`url(#${gradId})`} filter="url(#softShadow)" />
-      <circle cx="110" cy="110" r="96" fill="none" stroke="white" strokeOpacity="0.25" strokeWidth="2" />
+//       {/* Fondo circular */}
+//       <circle cx="110" cy="110" r="98" fill={`url(#${gradId})`} filter="url(#softShadow)" />
+//       <circle cx="110" cy="110" r="96" fill="none" stroke="white" strokeOpacity="0.25" strokeWidth="2" />
 
-      {/* Cabeza */}
-      <circle cx="110" cy="90" r="24" fill="#F8D7C0" />
-      {/* Pelo */}
-      <path d="M90 88c2-18 40-22 42 0-10-8-28-8-42 0z" fill="#1F2937" />
-      {/* Cuerpo */}
-      <rect x="84" y="116" width="52" height="40" rx="10" fill="#ffffff" fillOpacity="0.9" />
-      {/* Portátil */}
-      <rect x="70" y="142" width="80" height="44" rx="8" fill="#111827" />
-      <circle cx="110" cy="164" r="5" fill="#10B981" />
-      {/* Brazos */}
-      <rect x="66" y="126" width="22" height="10" rx="5" fill="#F8D7C0" />
-      <rect x="132" y="126" width="22" height="10" rx="5" fill="#F8D7C0" />
-      {/* Manos */}
-      <circle cx="80" cy="156" r="6" fill="#F8D7C0" />
-      <circle cx="140" cy="156" r="6" fill="#F8D7C0" />
-      {/* “Código” en pantalla */}
-      <rect x="84" y="148" width="52" height="3" fill="#10B981" opacity="0.8" />
-      <rect x="84" y="155" width="36" height="3" fill="#34D399" opacity="0.7" />
-      <rect x="84" y="162" width="44" height="3" fill="#A7F3D0" opacity="0.6" />
-    </svg>
-  );
-}
+//       {/* Cabeza */}
+//       <circle cx="110" cy="90" r="24" fill="#F8D7C0" />
+//       {/* Pelo */}
+//       <path d="M90 88c2-18 40-22 42 0-10-8-28-8-42 0z" fill="#1F2937" />
+//       {/* Cuerpo */}
+//       <rect x="84" y="116" width="52" height="40" rx="10" fill="#ffffff" fillOpacity="0.9" />
+//       {/* Portátil */}
+//       <rect x="70" y="142" width="80" height="44" rx="8" fill="#111827" />
+//       <circle cx="110" cy="164" r="5" fill="#10B981" />
+//       {/* Brazos */}
+//       <rect x="66" y="126" width="22" height="10" rx="5" fill="#F8D7C0" />
+//       <rect x="132" y="126" width="22" height="10" rx="5" fill="#F8D7C0" />
+//       {/* Manos */}
+//       <circle cx="80" cy="156" r="6" fill="#F8D7C0" />
+//       <circle cx="140" cy="156" r="6" fill="#F8D7C0" />
+//       {/* “Código” en pantalla */}
+//       <rect x="84" y="148" width="52" height="3" fill="#10B981" opacity="0.8" />
+//       <rect x="84" y="155" width="36" height="3" fill="#34D399" opacity="0.7" />
+//       <rect x="84" y="162" width="44" height="3" fill="#A7F3D0" opacity="0.6" />
+//     </svg>
+//   );
+// }
 
 /* ===== Órbita de logos SIN giro propio de los iconos ===== */
 function OrbitLogos() {
   // Ajustes comunes
   const radius = 120;                 // radio de la órbita en px
   const speedDegPerSec = 12;          // velocidad angular en grados/seg
-  const sizeDefault = 40;
+  
 
   return (
     <div
